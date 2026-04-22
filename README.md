@@ -14,7 +14,7 @@ Chapter website + private member portal for **Delta Sigma Pi, Duke University**.
 ## 1. Local setup
 
 ```bash
-cd ~/duke-dsp
+cd ~/Documents/GitHub/DukeDSP
 npm install       # already done during scaffold
 cp .env.local.example .env.local
 ```
