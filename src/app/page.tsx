@@ -2,9 +2,12 @@ import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Hero } from "@/components/home/Hero";
 import { About } from "@/components/home/About";
-import { Pillars } from "@/components/home/Pillars";
-import { Recruitment } from "@/components/home/Recruitment";
+import { Offerings } from "@/components/home/Offerings";
+import { Approach } from "@/components/home/Approach";
+import { Initiatives } from "@/components/home/Initiatives";
+import { Testimonials } from "@/components/home/Testimonials";
 import { AlumniTeaser } from "@/components/home/AlumniTeaser";
+import { News } from "@/components/home/News";
 import { Contact } from "@/components/home/Contact";
 
 export default function Home() {
@@ -14,9 +17,12 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <About />
-        <Pillars />
-        <Recruitment />
+        <Offerings />
+        <Approach />
+        <Initiatives />
+        <Testimonials />
         <AlumniTeaser />
+        <News />
         <Contact />
       </main>
       <SiteFooter />

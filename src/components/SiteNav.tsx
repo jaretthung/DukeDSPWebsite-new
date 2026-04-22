@@ -2,48 +2,44 @@ import Link from "next/link";
 
 const links = [
   { href: "/#about", label: "About" },
-  { href: "/#pillars", label: "Pillars" },
-  { href: "/#recruitment", label: "Recruitment" },
+  { href: "/#offerings", label: "Offerings" },
+  { href: "/#approach", label: "Approach" },
+  { href: "/#initiatives", label: "Initiatives" },
   { href: "/#alumni", label: "Alumni" },
-  { href: "/#contact", label: "Contact" },
+  { href: "/#news", label: "News" },
 ];
 
 export function SiteNav() {
   return (
-    <header className="sticky top-0 z-30 border-b border-line/70 bg-background/85 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
-        <Link href="/" className="flex items-center gap-2">
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-sm bg-navy text-gold font-display text-lg font-semibold">
+    <header className="sticky top-0 z-30 border-b border-line bg-background/90 backdrop-blur">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-10">
+        <Link href="/" className="flex items-center gap-3">
+          <span className="inline-flex h-8 w-8 items-center justify-center border border-ink text-ink font-medium text-[13px] tracking-tight">
             ΔΣΠ
           </span>
-          <span className="hidden sm:block">
-            <span className="block text-[11px] uppercase tracking-[0.18em] text-muted">
-              Duke University
-            </span>
-            <span className="block font-display text-sm font-semibold text-ink">
-              Delta Sigma Pi
-            </span>
+          <span className="hidden sm:flex flex-col leading-tight">
+            <span className="eyebrow text-muted">Duke University</span>
+            <span className="text-sm font-medium text-ink">Delta Sigma Pi</span>
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-7 text-sm text-ink md:flex">
-          {links.map((link) => (
+        <nav className="hidden items-center gap-8 text-sm text-ink md:flex">
+          {links.map((l) => (
             <Link
-              key={link.href}
-              href={link.href}
-              className="hover:text-navy transition-colors"
+              key={l.href}
+              href={l.href}
+              className="hover:opacity-60 transition-opacity"
             >
-              {link.label}
+              {l.label}
             </Link>
           ))}
         </nav>
 
         <Link
-          href="/portal"
-          className="inline-flex items-center gap-1.5 rounded-full bg-navy px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white hover:bg-purple transition-colors"
+          href="/#contact"
+          className="inline-flex items-center gap-1.5 border border-ink px-4 py-2 text-sm font-medium text-ink hover:bg-ink hover:text-background transition-colors"
         >
-          Member Portal
-          <span aria-hidden>→</span>
+          Contact
         </Link>
       </div>
     </header>

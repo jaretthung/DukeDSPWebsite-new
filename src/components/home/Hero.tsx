@@ -2,69 +2,46 @@ import Link from "next/link";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden border-b border-line bg-background">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-[0.05]"
-        style={{
-          backgroundImage:
-            "radial-gradient(circle at 20% 20%, var(--duke-navy) 0, transparent 45%), radial-gradient(circle at 80% 30%, var(--dsp-purple) 0, transparent 45%), radial-gradient(circle at 50% 85%, var(--dsp-gold) 0, transparent 40%)",
-        }}
-      />
-      <div className="relative mx-auto max-w-6xl px-6 pt-20 pb-24 md:pt-28 md:pb-32">
-        <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-navy">
-          <span className="inline-block h-px w-8 bg-gold" />
-          Duke University · Chapter
-        </p>
-
-        <h1 className="mt-6 max-w-4xl font-display text-5xl leading-[1.05] tracking-tight text-ink md:text-7xl">
-          A brotherhood of
-          <span className="text-navy"> scholars</span>,
-          <span className="text-purple"> leaders</span>, and
-          <span className="text-gold"> professionals</span>.
-        </h1>
-
-        <p className="mt-7 max-w-2xl text-lg leading-relaxed text-muted">
-          Delta Sigma Pi at Duke is where students pursuing careers in business,
-          finance, consulting, and beyond sharpen their craft together — through
-          rigorous professional development, lifelong friendship, and meaningful
-          service to the Durham community.
-        </p>
-
-        <div className="mt-10 flex flex-wrap items-center gap-3">
-          <Link
-            href="/#recruitment"
-            className="inline-flex items-center gap-2 rounded-full bg-navy px-5 py-3 text-sm font-semibold text-white hover:bg-purple transition-colors"
-          >
-            Explore recruitment
-            <span aria-hidden>→</span>
-          </Link>
-          <Link
-            href="/portal"
-            className="inline-flex items-center gap-2 rounded-full border border-navy/30 bg-white px-5 py-3 text-sm font-semibold text-navy hover:border-navy hover:bg-navy hover:text-white transition-colors"
-          >
-            Member portal
-          </Link>
+    <section className="relative border-b border-line">
+      <div className="mx-auto grid max-w-7xl gap-10 px-6 pt-20 pb-24 md:grid-cols-12 md:gap-14 md:pt-28 md:pb-32 lg:px-10">
+        <div className="md:col-span-8">
+          <p className="eyebrow text-muted">Duke University · Chapter</p>
+          <h1 className="h-display mt-8 text-[12vw] text-ink md:text-[8.5rem] lg:text-[10rem]">
+            Built for
+            <br />
+            business
+            <span className="text-accent">.</span>
+          </h1>
         </div>
 
-        <dl className="mt-16 grid grid-cols-2 gap-8 border-t border-line pt-8 text-sm md:grid-cols-4">
-          <div>
-            <dt className="text-xs uppercase tracking-wider text-muted">Founded</dt>
-            <dd className="mt-1 font-display text-2xl text-ink">1907</dd>
+        <div className="md:col-span-4 md:pt-40 lg:pt-56">
+          <p className="max-w-sm text-base leading-relaxed text-ink-2">
+            Delta Sigma Pi at Duke prepares students for careers in business,
+            finance, consulting, and beyond through rigorous professional
+            development, brotherhood, and service.
+          </p>
+          <p className="mt-5 max-w-sm text-base leading-relaxed text-muted">
+            Founded in 1907, Delta Sigma Pi is the oldest professional
+            business fraternity in the country. Our chapter carries that
+            standard on West Campus.
+          </p>
+
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <Link
+              href="/#approach"
+              className="inline-flex items-center gap-2 border border-ink bg-ink px-5 py-3 text-sm font-medium text-background hover:bg-transparent hover:text-ink transition-colors"
+            >
+              Our approach
+              <span aria-hidden>→</span>
+            </Link>
+            <Link
+              href="/portal"
+              className="inline-flex items-center gap-2 border border-ink px-5 py-3 text-sm font-medium text-ink hover:bg-ink hover:text-background transition-colors"
+            >
+              Member portal
+            </Link>
           </div>
-          <div>
-            <dt className="text-xs uppercase tracking-wider text-muted">National brothers</dt>
-            <dd className="mt-1 font-display text-2xl text-ink">300K+</dd>
-          </div>
-          <div>
-            <dt className="text-xs uppercase tracking-wider text-muted">Cardinal principles</dt>
-            <dd className="mt-1 font-display text-2xl text-ink">Four</dd>
-          </div>
-          <div>
-            <dt className="text-xs uppercase tracking-wider text-muted">Home</dt>
-            <dd className="mt-1 font-display text-2xl text-ink">Durham, NC</dd>
-          </div>
-        </dl>
+        </div>
       </div>
     </section>
   );
