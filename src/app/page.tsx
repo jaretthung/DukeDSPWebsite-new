@@ -5,6 +5,7 @@ import { About } from "@/components/home/About";
 import { Offerings } from "@/components/home/Offerings";
 import { Approach } from "@/components/home/Approach";
 import { Initiatives } from "@/components/home/Initiatives";
+import { Leadership } from "@/components/home/Leadership";
 import { Testimonials } from "@/components/home/Testimonials";
 import { AlumniTeaser } from "@/components/home/AlumniTeaser";
 import { News } from "@/components/home/News";
@@ -20,6 +21,7 @@ export default function Home() {
         <Offerings />
         <Approach />
         <Initiatives />
+        <Leadership />
         <Testimonials />
         <AlumniTeaser />
         <News />
